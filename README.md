@@ -15,7 +15,7 @@ I'm studying at The Rolling Scopes School.  Learning javaScript
 
 
 ## 🎸 My interactive CV
-<a href="https://friendly-banoffee-cad21e.netlify.app"><img src="https://img.shields.io/badge/%E2%96%B6_Open_live-e5391f?style=for-the-badge" alt="Open my interactive CV" height="44"></a>
+<a href="https://taupe-tulumba-9d1039.netlify.app"><img src="https://img.shields.io/badge/%E2%96%B6_Open_live-e5391f?style=for-the-badge" alt="Open my interactive CV" height="44"></a>
 
 </div>
 
